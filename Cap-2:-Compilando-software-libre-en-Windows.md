@@ -62,6 +62,10 @@ Seleccionar un poco más abajo el paquete **mingw32-gcc-g++**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-13.png)
 
+Seleecionar más paquetes: MinGW-autotools/mingw32-autotools, mingw32-autoconf, mingw32-automake, Msys/msys-developer-tools. Por último ...
+
+![]()
+
 TODO
 
 # Referencias
