@@ -29,6 +29,23 @@ Fri Jan 22 04:49:08 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
 $ sudo apt-get install qemu
 ```
 
+* **Crear un disco virtual de 40GB**:
+
+En nuestro home creamos el directorio **machines/windows** y entramos en él:
+```
+mkdir machines
+cd machines/
+mkdir windows
+cd windows/
+
+```
+Ahora creamos un disco de 40G, de tipo qcow2 que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
+
+```
+$ qemu-img create -f qcow2 disk.qcow2 40G
+Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off cluster_size=65536 lazy_refcounts=off refcount_bits=16
+```
+
 
 
 # Referencias
