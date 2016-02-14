@@ -50,10 +50,15 @@ Seleccionar **MinGW Base Systema** en el árbol de la izquierda y el paquete **m
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-10.png)
 
+Pulsar con el botón derecho y marcar la opción "**mark for install**"
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-11.png)
 
+Varios paquetes se seleccionarán automáticamente
+
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-12.png)
+
+TODO
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
