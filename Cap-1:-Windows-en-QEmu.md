@@ -94,7 +94,13 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-2.png)
 
+   En la imagen ISO de instalación están todos los tipos de windows 7 para instalar. Seleccionamos (por ejemplo) la versión **Home Premium** para 64 bits:
 
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-3.png)
+
+   En la siguiente pantalla seleccionamos la **instalación custom**:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-4.png)
 
 # Arrancando Windows 7
 
