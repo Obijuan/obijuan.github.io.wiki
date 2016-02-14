@@ -134,11 +134,11 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-12.png)
 
-   Comienza a configurarse el escritorio:
+   Comienza a **configurarse el escritorio**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-13.png)
 
-   y finalmente ya tenemos el windows 7 listo:
+   y finalmente **ya tenemos el windows 7 listo**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-14.png)
 
