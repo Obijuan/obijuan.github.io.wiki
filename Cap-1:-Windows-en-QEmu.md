@@ -207,6 +207,11 @@ Se habrá creado un **enlace en el escritorio**. Cerramos el IE y abrimos el **F
 
 **¡Ya estamos listos para navegar!**
 
+# Acceso a la línea de comandos
+
+La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. Las instrucciones para ejecutarla y configurarla son las siguientes:
+
+
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
