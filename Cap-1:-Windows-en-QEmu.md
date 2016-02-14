@@ -5,7 +5,7 @@ Para desarrollar **software libre multiplataforma** es muy útil disponer de una
 
 # Instalando Windows 7 en Qemu
 
-Estas instrucciones las estoy ejecutando desde un ordenador Ubuntu 15.10:
+Estas instrucciones las estoy ejecutando desde un ordenador GNU/Linux con **Ubuntu 15.10**:
 
 ```bash
 $ lsb_release -a
