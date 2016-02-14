@@ -197,11 +197,11 @@ Y luego pinchamos en **instalar**. Comienza la descarga e instalación:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-3.png)
 
-Indicamos que no queremos importar nada de Internet explorer:
+Indicamos que **no queremos importar nada** de Internet explorer:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-4.png)
 
-Se habrá creado un enlace en el escritorio. Cerramos el IE y abrimos el Firefox:
+Se habrá creado un **enlace en el escritorio**. Cerramos el IE y abrimos el **Firefox**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-5.png)
 
