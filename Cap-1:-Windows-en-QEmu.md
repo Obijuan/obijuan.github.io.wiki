@@ -53,6 +53,13 @@ A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
 Cambiarle el nombre a **install.iso**
 
+* **Cargar el modulo KVM** para que vaya más rápido:
+```bash
+$ sudo modprobe kvm_intel
+```
+
+
+
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
 * [QEMU](http://wiki.qemu.org)
