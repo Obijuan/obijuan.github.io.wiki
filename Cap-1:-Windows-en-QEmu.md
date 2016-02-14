@@ -250,4 +250,5 @@ Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International Lice
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/). Estupendo documento en inglés, en el que me he basado para hacer la guía de instalación de QEMU **¡Gracias!**
-* [QEMU](http://wiki.qemu.org)
+
+* [QEMU](http://wiki.qemu.org). Máquina virtual libre
