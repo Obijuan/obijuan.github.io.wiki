@@ -43,7 +43,8 @@ Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinám
 
 ```
 $ qemu-img create -f qcow2 disk.qcow2 40G
-Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off cluster_size=65536 lazy_refcounts=off refcount_bits=16
+Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off 
+cluster_size=65536 lazy_refcounts=off refcount_bits=16
 ```
 
 
