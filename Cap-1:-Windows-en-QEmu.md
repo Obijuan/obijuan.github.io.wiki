@@ -42,11 +42,11 @@ cd windows/
 
     Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
 
-```
+    ```
 $ qemu-img create -f qcow2 disk.qcow2 40G
 Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off 
 cluster_size=65536 lazy_refcounts=off refcount_bits=16
-```
+    ```
 
     A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
