@@ -86,6 +86,13 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
    ```
    El parámetro **-m 4096** indica que usaremos **4GB** de memoria RAM
 
+# Arrancando Windows 7
+
+Para **lanzar la máquina virtual** con windows 7 ya instalado, ejecutamos el siguiente comando:
+```
+$ qemu-system-x86_64 -enable-kvm -m 4096 -vga std -daemonize ~/machines/windows/disk.qcow2
+```
+
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
 * [QEMU](http://wiki.qemu.org)
