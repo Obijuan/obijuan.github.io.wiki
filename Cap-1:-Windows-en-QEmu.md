@@ -235,7 +235,7 @@ La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. L
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-6.png)
 
-* **Ya tenemos la consola lista**
+* **¡¡Ya tenemos la consola lista!!**
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-7.png)
 
