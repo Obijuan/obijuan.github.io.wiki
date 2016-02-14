@@ -4,7 +4,7 @@ Una de las **ventajas del software libre** es que lo podemos hacer **multiplataf
 
 En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org/) para compilar aplicaciones en Windows. También instalaremos el **cliente de git** y como ejemplo compilaremos la [biblioteca libusb](https://github.com/libusb/libusb), necesaria para compilar las herramientas icestorm para trabajar con FPGAs
 
-## Instalación de la herramienta libre MinGW
+# Instalación del entorno libre MinGW
 
 [MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc. La instalamos siguiendo los siguientes pasos:
 
@@ -12,7 +12,7 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-1.png)
 
-
+# Instalación de las herramientas de desarrollo
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
