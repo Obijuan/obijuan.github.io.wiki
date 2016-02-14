@@ -71,6 +71,7 @@ $ sudo gedit /etc/modprobe.d/kvm.conf
     ```
 kvm_intel
     ```
+
 **¡Nuestra máquina virtual está lista!**
 
 # Instalando Windows 7 en QEMU
