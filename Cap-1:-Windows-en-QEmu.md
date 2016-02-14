@@ -57,7 +57,23 @@ Cambiarle el nombre a **install.iso**
 ```bash
 $ sudo modprobe kvm_intel
 ```
+Podemos comprobar si ya está cargado con:
 
+```bash
+$ lsmod | grep kvm
+kvm_intel             167936  0
+kvm                   512000  1 kvm_intel
+```
+
+Para hacer que se **cargue al arrancar** el ordenador, editamos el fichero **/etc/modprobe.d/kvm.conf**:
+```bash
+$ sudo gedit /etc/modprobe.d/kvm.conf
+```
+
+y añadimos el módulo:
+```
+kvm_intel
+```
 
 
 # Referencias
