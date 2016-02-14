@@ -231,7 +231,7 @@ La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. L
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-5.png)
 
-   Seleccionamos la letra "Lucida Console" y tamaño 14 y le damos al ok
+   Seleccionamos la letra "**Lucida Console**" y **tamaño 14**. Le damos al ok
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-6.png)
 
