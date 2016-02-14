@@ -40,7 +40,7 @@ mkdir windows
 cd windows/
     ```
 
-Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
+    Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
 
 ```
 $ qemu-img create -f qcow2 disk.qcow2 40G
