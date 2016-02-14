@@ -23,6 +23,7 @@ $ uname -a
 Linux dagobah 4.2.0-27-generic #32-Ubuntu SMP 
 Fri Jan 22 04:49:08 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
 ```
+Para realizar la instalación hay que seguir los siguientes paso:
 
 * **Instalar qemu**:
     ```
@@ -47,30 +48,30 @@ Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off
 cluster_size=65536 lazy_refcounts=off refcount_bits=16
 ```
 
-A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
+    A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
 * **Cargar el modulo KVM** para que vaya más rápido:
-```bash
+    ```bash
 $ sudo modprobe kvm_intel
-```
-Podemos comprobar si ya está cargado con:
+    ```
+    Podemos comprobar si ya está cargado con:
 
-```bash
+    ```bash
 $ lsmod | grep kvm
 kvm_intel             167936  0
 kvm                   512000  1 kvm_intel
-```
+    ```
 
-Para hacer que se **cargue al arrancar** el ordenador, editamos el fichero **/etc/modprobe.d/kvm.conf**:
-```bash
+    Para hacer que se **cargue al arrancar** el ordenador, editamos el fichero **/etc/modprobe.d/kvm.conf**:
+    ```bash
 $ sudo gedit /etc/modprobe.d/kvm.conf
-```
+    ```
 
-y añadimos el módulo:
-```
+    y añadimos el módulo:
+    ```
 kvm_intel
-```
-¡Nuestra máquina virtual está lista!
+    ```
+**¡Nuestra máquina virtual está lista!**
 
 # Instalando Windows 7 en QEMU
 
