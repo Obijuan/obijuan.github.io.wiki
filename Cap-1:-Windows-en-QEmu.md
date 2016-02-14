@@ -47,7 +47,10 @@ Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off
 cluster_size=65536 lazy_refcounts=off refcount_bits=16
 ```
 
+A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
+* **Copiar la imagen ISO con Windows 7 al directorio de trabajo**
+Cambiarle el nombre a **install.iso**
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
