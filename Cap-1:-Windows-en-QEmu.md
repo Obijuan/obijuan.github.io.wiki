@@ -212,8 +212,32 @@ Se habrá creado un **enlace en el escritorio**. Cerramos el IE y abrimos el **F
 La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. Las instrucciones para ejecutarla y configurarla son las siguientes:
 
 * Acceder al **menú principal** y escribir **cmd** en la línea de búsqueda:
+
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-1.png)
 
+* **Arrancar la línea de comandos**. Pinchar en la primera opción: cmd. Aparecerá la línea de comandos, que se abre en nuestro directorio de trabajo (home): ** c:\home\smith**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-2.png)
+
+* **Anclar la línea de comandos a la barra inferior**. Para ello pinchamos con el botón derecho sobre el icono de la linea de comandos en la barra inferior y le damos a la opción "**pin this program to taskbar**"
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-3.png)
+
+* **Cambiar el tipo de letra**. La letra por defecto de la línea de comandos es un poco fea. Para cambiarla, pulsar con el botón derecho sobre la propia línea de comandos y elegir la opción "**properties**"
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-4.png)
+
+   Aparecerá el menú con el tipo de letra actual y su tamaño:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-5.png)
+
+   Seleccionamos la letra "Lucida Console" y tamaño 14 y le damos al ok
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-6.png)
+
+* **Ya tenemos la consola lista**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-7.png)
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
