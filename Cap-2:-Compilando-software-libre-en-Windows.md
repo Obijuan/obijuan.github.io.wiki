@@ -38,7 +38,7 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
    Cerramos el navegador. En el escritorio veremos el enlace directo al **instalador de paquetes**
 
-[](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-8.png)
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-8.png)
 
 # Instalación de las herramientas de desarrollo
 
