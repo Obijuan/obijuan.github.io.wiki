@@ -211,6 +211,8 @@ Se habrá creado un **enlace en el escritorio**. Cerramos el IE y abrimos el **F
 
 La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. Las instrucciones para ejecutarla y configurarla son las siguientes:
 
+* Acceder al **menú principal** y escribir **cmd** en la línea de búsqueda:
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-1.png)
 
 
 # Referencias
