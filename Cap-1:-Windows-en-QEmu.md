@@ -14,7 +14,11 @@ Distributor ID:	Ubuntu
 Description:	Ubuntu 15.10
 Release:	15.10
 Codename:	wily
+```
 
+con este kernel:
+
+```bash
 $ uname -a
 Linux dagobah 4.2.0-27-generic #32-Ubuntu SMP 
 Fri Jan 22 04:49:08 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
