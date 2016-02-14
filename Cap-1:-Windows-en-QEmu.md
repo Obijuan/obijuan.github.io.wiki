@@ -174,6 +174,14 @@ Nos aparece la ventana que nos permite **cambiar la resolución**. Por defecto e
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-2.png)
 
+Pinchamos en **Resolution** y establecemos la resolución que queramos (yo usaré **1280 x 720**)
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-3.png)
+
+Pinchamos en **ok** y luego en **Keep**. Ahora la ventana de QEMU será más grande:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-4.png)
+
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
 * [QEMU](http://wiki.qemu.org)
