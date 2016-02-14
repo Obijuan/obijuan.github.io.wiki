@@ -16,6 +16,10 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-2.png)
 
+* **Ejecutar el instalador**. Darle a la flecha de descargas de Firefox y pinchar en el archivo bajado: **mingw-get-setup.exe**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-3.png)
+
 # Instalación de las herramientas de desarrollo
 
 # Referencias
