@@ -6,7 +6,13 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 ## Instalación de la herramienta libre MinGW
 
-[MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc.
+[MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc. La instalamos siguiendo los siguientes pasos:
+
+* **Entrar en la web de** [MinGW](http://www.mingw.org/)
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-1.png)
+
+
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
