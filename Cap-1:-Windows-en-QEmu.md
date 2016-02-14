@@ -76,9 +76,14 @@ kvm_intel
 
 # Instalando Windows 7 en QEMU
 
-* **Copiar la imagen ISO con Windows 7 al directorio de trabajo**
+* **Copiar la imagen ISO con Windows 7 al directorio de trabajo** ~/machines/windows
 
-Cambiarle el nombre a **install.iso**
+    Cambiarle el nombre a **install.iso**
+
+* **Lanzar la máquina virtual**:
+```
+$ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
+```
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
