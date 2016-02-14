@@ -182,13 +182,10 @@ Pinchamos en **ok** y luego en **Keep changes**. Ahora la ventana de QEMU será 
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-4.png)
 
-# Instalando Firefox
-Primero instalaré el **navegador Firefox**, que es libre. En mi naturaleza está el usar todas las herramientas libres que sean posibles, no lo puedo evitar ;-)
+# Instalando Firefox (opcional)
+Instalaremos el **navegador Firefox**, que es libre. En mi naturaleza está el usar todas las herramientas libres que sean posibles, no lo puedo evitar ;-)
 
 
-
-
-## Instalar Firefox (opcional)
 
 
 
