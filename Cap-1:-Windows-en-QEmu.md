@@ -100,6 +100,11 @@ Al lanzar el script se nos abrirá la máquina virtual con Windows 7:
 
 TODO
 
+# Configurando Windows 7
+
+## Configurando la resolución de la pantalla
+
+
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
