@@ -182,12 +182,14 @@ Pinchamos en **ok** y luego en **Keep changes**. Ahora la ventana de QEMU será 
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-4.png)
 
-# Instalación de la herramienta libre MinGW
+# Instalando Firefox
+Primero instalaré el **navegador Firefox**, que es libre. En mi naturaleza está el usar todas las herramientas libres que sean posibles, no lo puedo evitar ;-)
 
-[MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc.
+
+
 
 ## Instalar Firefox (opcional)
-Primero instalaré el **navegador Firefox**, que es libre. En mi naturaleza está el usar todas las herramientas libres que sean posibles, no lo puedo evitar ;-)
+
 
 
 # Referencias
