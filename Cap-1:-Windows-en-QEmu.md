@@ -184,7 +184,7 @@ Pinchamos en **ok** y luego en **Keep changes**. Ahora la ventana de QEMU será 
 
 # Instalación de la herramienta libre MinGW
 
-[MinGW](http://www.mingw.org/) es un entorno de desarrollo libre para windows, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc.
+[MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc.
 
 ## Instalar Firefox (opcional)
 Primero instalaré el **navegador Firefox**, que es libre. En mi naturaleza está el usar todas las herramientas que sean posibles, no lo puedo evitar ;-)
