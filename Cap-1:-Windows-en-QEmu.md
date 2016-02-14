@@ -3,7 +3,7 @@ Para desarrollar **software libre multiplataforma** es muy útil disponer de una
 
 [QEMU](http://wiki.qemu.org) es una máquina virtual libre (licencia GPL) que nos permite probar diferentes sistemas operativos de forma segura, sin que podamos romper nada
 
-# Instalando Windows 7 en Qemu
+# Instalando y configurando QEMU
 
 Estas instrucciones las estoy ejecutando desde un ordenador GNU/Linux con **Ubuntu 15.10**:
 
@@ -49,10 +49,6 @@ cluster_size=65536 lazy_refcounts=off refcount_bits=16
 
 A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
-* **Copiar la imagen ISO con Windows 7 al directorio de trabajo**
-
-Cambiarle el nombre a **install.iso**
-
 * **Cargar el modulo KVM** para que vaya más rápido:
 ```bash
 $ sudo modprobe kvm_intel
@@ -74,7 +70,13 @@ y añadimos el módulo:
 ```
 kvm_intel
 ```
+¡Nuestra máquina virtual está lista!
 
+# Instalando Windows 7 en QEMU
+
+* **Copiar la imagen ISO con Windows 7 al directorio de trabajo**
+
+Cambiarle el nombre a **install.iso**
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
