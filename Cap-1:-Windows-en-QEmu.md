@@ -239,10 +239,10 @@ La **línea de comandos** la utilizaremos mucho para compilar y hacer pruebas. L
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-cmd-7.png)
 
-# Authors
+# Autor
 * Juan González (Obijuan)  
 
-# License
+# Licencia
 ![](https://github.com/Obijuan/platformio-simplez/raw/master/doc/images/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
