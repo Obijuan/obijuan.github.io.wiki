@@ -158,7 +158,7 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -vga std -daemonize ~/machines/windows/
 ```
 Para que el proceso sea más rápido, es mejor crear un script llamado **windows.sh** que ejecute el comando entero
 
-Al lanzar el script se nos abrirá la máquina virtual con Windows 7:
+Al lanzar el script se nos abrirá la **máquina virtual con Windows 7**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-start-1.png)
 
