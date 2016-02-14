@@ -20,7 +20,7 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-3.png)
 
-   Darle al botón de Run para ejecutarlo
+   Darle al botón de **Run** para ejecutarlo
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-4.png)
 
@@ -28,10 +28,11 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-5.png)
 
-   En la siguiente pantalla pinchamos en **Continue**. Comienzan a bajarse e instalarse los diferentes paquetes. Al cabo de unos minutos la instalación finaliza y pinchamos nuevamente en **Continue**
+   En la siguiente pantalla pinchamos en **Continue**. Comienzan a bajarse e instalarse los diferentes paquetes. 
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-6.png)
 
+   Al cabo de unos minutos la **instalación finaliza** y pinchamos nuevamente en **Continue**
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-7.png)
 
