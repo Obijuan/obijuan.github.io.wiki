@@ -50,6 +50,7 @@ cluster_size=65536 lazy_refcounts=off refcount_bits=16
 A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
 * **Copiar la imagen ISO con Windows 7 al directorio de trabajo**
+
 Cambiarle el nombre a **install.iso**
 
 # Referencias
