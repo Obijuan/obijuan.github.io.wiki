@@ -42,5 +42,13 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 
 # Instalación de las herramientas de desarrollo
 
+Ejecutar el **MinGW** installation manager mediante el atajo del escritorio:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-9.png)
+
+Seleccionar **MinGW Base Systema** en el árbol de la izquierda y el paquete **mingw32-base** en la derecha
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-10.png)
+
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
