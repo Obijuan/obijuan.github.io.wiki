@@ -58,6 +58,10 @@ Varios paquetes se seleccionarán automáticamente
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-12.png)
 
+Seleccionar un poco más abajo el paquete **mingw32-gcc-g++**:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-13.png)
+
 TODO
 
 # Referencias
