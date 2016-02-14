@@ -160,7 +160,7 @@ Para que el proceso sea más rápido, es mejor crear un script llamado **windows
 
 Al lanzar el script se nos abrirá la máquina virtual con Windows 7:
 
-TODO
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-start-1.png)
 
 # Configurando Windows 7
 
