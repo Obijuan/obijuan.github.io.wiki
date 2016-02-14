@@ -24,6 +24,11 @@ Linux dagobah 4.2.0-27-generic #32-Ubuntu SMP
 Fri Jan 22 04:49:08 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
+* **Instalar qemu**:
+```
+$ sudo apt-get install qemu
+```
+
 
 
 # Referencias
