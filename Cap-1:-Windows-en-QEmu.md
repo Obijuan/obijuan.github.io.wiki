@@ -178,7 +178,7 @@ Pinchamos en **Resolution** y establecemos la resolución que queramos (yo usar�
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-3.png)
 
-Pinchamos en **ok** y luego en **Keep**. Ahora la ventana de QEMU será más grande:
+Pinchamos en **ok** y luego en **Keep changes**. Ahora la ventana de QEMU será más grande:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-4.png)
 
