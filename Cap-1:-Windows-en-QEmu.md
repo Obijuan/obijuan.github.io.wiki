@@ -193,11 +193,7 @@ Pinchamos en el **botón de descarga**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-2.png)
 
-Y luego pinchamos en **instalar**:
-
-![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-2.png)
-
-Comienza la descarga e instalación:
+Y luego pinchamos en **instalar**. Comienza la descarga e instalación:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-firefox-3.png)
 
