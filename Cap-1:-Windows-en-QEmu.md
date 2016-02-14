@@ -166,7 +166,13 @@ Al lanzar el script se nos abrirá la **máquina virtual con Windows 7**:
 
 ## Configurando la resolución de la pantalla
 
+Abrimos el **menú principal** y escribimos "**resolution**". Pinchamos en la primera opción, que dice "**adjust screen resolution**"
 
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-1.png)
+
+Nos aparece la ventana que nos permite **cambiar la resolución**. Por defecto está en 800x600:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-configuration-2.png)
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
