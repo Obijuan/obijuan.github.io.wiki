@@ -81,9 +81,9 @@ kvm_intel
     Cambiarle el nombre a **install.iso**
 
 * **Lanzar la máquina virtual**:
-```
+   ```
 $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
-```
+   ```
 
 # Referencias
 * [Guide to running Linux in qemu](https://www.reddit.com/r/archlinux/comments/1fg3y9/guide_to_running_windows_7_in_qemu/)
