@@ -110,6 +110,14 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-6.png)
 
+   Al completar la instalación nos pedirá el **nombre del usuario**. Ponemos el que queramos, por ejemplo **smith**:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-7.png)
+
+   y no pondremos ningún passowrd, ya que este windows lo usaremos para hacer pruebas de desarrollo en una máquina virtual, por lo que le damos a **next**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-8.png)
+
 # Arrancando Windows 7
 
 Para **lanzar la máquina virtual** con windows 7 ya instalado, ejecutamos el siguiente comando:
