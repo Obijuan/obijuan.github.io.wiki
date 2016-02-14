@@ -86,7 +86,9 @@ $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
    ```
    El parámetro **-m 4096** indica que usaremos **4GB** de memoria RAM
 
-TODO
+   Comenzará a ejecutarse la instalación de Windows 7:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-install-1.png)
 
 # Arrancando Windows 7
 
