@@ -16,7 +16,7 @@ Release:	15.10
 Codename:	wily
 ```
 
-con este kernel:
+con este **kernel**:
 
 ```bash
 $ uname -a
