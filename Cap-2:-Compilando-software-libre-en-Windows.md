@@ -7,3 +7,6 @@ En este capítulo **instalaremos el entorno libre** [MinGW](http://www.mingw.org
 ## Instalación de la herramienta libre MinGW
 
 [MinGW](http://www.mingw.org/) es un **entorno de desarrollo libre para windows**, basado en las herramientas de GNU: gcc, bintuils, flex, yacc, etc.
+
+# Referencias
+* [Entorno de desarrolllo Mingw](http://www.mingw.org/)
