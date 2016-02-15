@@ -144,7 +144,25 @@ TODO
 git clone https://github.com/libusb/libusb.git
 cd libusb
 ./autogen.sh
+make
 ```
+
+Sale este mensaje de error:
+
+```
+os/windows_nt_common.c: In function 'windows_error_str':
+os/windows_nt_common.c:91:30: error: 'FACILITY_SETUPAPI' undeclared (first use in this function)
+error_code = 0x80000000 | (FACILITY_SETUPAPI << 16) | (error_code & 0X00000FFFF);
+```
+
+Se arregla fácilmente escribiendo esta línea:
+
+```
+#define FACILITY_SETUPAPI 15
+```
+En la línea 35 del fichero os/windows_nt_common.c
+
+
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
 * [Instalando GIT](https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
