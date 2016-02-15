@@ -14,6 +14,7 @@ mkdir build
 cd build
 ```
 Instalar cmake:
+* [Descarga instalador windows](https://cmake.org/files/v3.4/cmake-3.4.3-win32-x86.exe)
 
 [Web cmake](https://cmake.org/)
 
