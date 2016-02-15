@@ -23,3 +23,4 @@ Instalar cmake:
 
 [Drivers FTDI windows](http://www.ftdichip.com/Drivers/VCP.htm)
 
+[Driver FTDI.exe](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fbqlabs%2Fhorus%2Fblob%2Fdevelop%2Fpkg%2Fwin32%2Fdrivers%2FCDM%2520v2.10.00%2520WHQL%2520Certified.exe&sa=D&sntz=1&usg=AFQjCNFUNdrq-gwyf1LXBp5tBEECBEjtBw)
