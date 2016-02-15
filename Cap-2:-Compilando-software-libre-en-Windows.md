@@ -138,9 +138,11 @@ TODO
 
 [Libusb: Página principal](http://libusb.info/)  
 [Libusb en github](https://github.com/libusb/libusb)
-
+```
 git clone https://github.com/libusb/libusb.git
-
+cd libusb
+./autogen.sh
+```
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
 * [Instalando GIT](https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
