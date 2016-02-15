@@ -5,4 +5,10 @@
 1. Compilar libusb
 2. Compilar libftdi
 
-[Web libftdi](http://www.intra2net.com/en/developer/libftdi/index.php)
+[Web libftdi](http://www.intra2net.com/en/developer/libftdi/index.php)  
+
+```
+git clone git://developer.intra2net.com/libftdi
+```
+
+
