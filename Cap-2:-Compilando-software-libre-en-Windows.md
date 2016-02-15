@@ -126,6 +126,8 @@ Comprobamos que el **gcc está accesible**, ejecutando **gcc --version** :
 
 **¡ya tenemos las herramientas configuradas!**
 
+**NOTA**: El "home" de la consola msys se encuentra físicamente en **C:\MinGW\msys\1.0\home\smith**
+
 # Instalación de git
 
 TODO
