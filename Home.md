@@ -12,6 +12,7 @@ git clone git://developer.intra2net.com/libftdi
 cd libftdi
 mkdir build
 cd build
+cmake  -DCMAKE_INSTALL_PREFIX="/usr" ../
 ```
 Instalar cmake:
 * [Descarga instalador windows](https://cmake.org/files/v3.4/cmake-3.4.3-win32-x86.exe)
