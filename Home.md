@@ -32,3 +32,9 @@ Donde hostbus es el bus, y hostaddr el número de device. Ej:
 ```
 qemu-system-x86_64 -enable-kvm -m 2048 -vga std -daemonize -soundhw ac97 -usb -device usb-host,hostbus=1,hostaddr=9 ~/machines/windows/disk.qcow2
 ```
+
+## Icestorm
+
+```
+git clone https://github.com/cliffordwolf/icestorm.git
+```
