@@ -128,10 +128,17 @@ Comprobamos que el **gcc está accesible**, ejecutando **gcc --version** :
 
 # Instalación de git
 
+TODO
+
 [Instalando GIT](https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
 
 # Biblioteca libusb
 
+TODO
+
+[Libusb en github](https://github.com/libusb/libusb)
+
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
 * [Instalando GIT](https://git-scm.com/book/es/v1/Empezando-Instalando-Git)
+* [Libusb en github](https://github.com/libusb/libusb)
