@@ -13,5 +13,6 @@ cd libftdi
 mkdir build
 cd build
 ```
+Instalar cmake:
 
 
