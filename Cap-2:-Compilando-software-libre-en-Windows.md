@@ -108,8 +108,23 @@ Por último **abrimos la línea de comandos** y comprobamos que el **compilador 
 
 ## Consola msys
 
-Mingw incluye una consola propio, **msys**, con estilo Unix/Linux, que nos facilita las cosas a la hora de compilar. Para tener acceso a ella creamos un enlace desde el escritorio
+**Mingw** incluye una consola propio, **msys**, con estilo Unix/Linux, que nos facilita las cosas a la hora de compilar. Para tener acceso a ella creamos un **acceso directo desde el escritorio**. Para ello abrimos el navegador de ficheros y nos vamos al directorio c:\MinGW\msys\1.0\ Seleccionamos el archivo msys (.bat) y creamos el enlace directo dándole al botón derecho/enviar al escritorio
 
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-23.png)
+
+Cerramos el navegador de archivos. Podemos ver nuestro **nuevo enlace en el escritorio**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-24.png)
+
+Lanzamos la **consola msys** para comprobar que funciona correctamente
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-25.png)
+
+Comprobamos que el **gcc está accesible**, ejecutando **gcc --version** :
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-26.png)
+
+**¡ya tenemos las herramientas configuradas!**
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
