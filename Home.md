@@ -9,6 +9,7 @@
 
 ```
 git clone git://developer.intra2net.com/libftdi
+cd libftdi
 ```
 
 
