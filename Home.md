@@ -21,4 +21,5 @@ Instalar cmake:
 
 [Web cmake](https://cmake.org/)
 
+[Drivers FTDI windows](http://www.ftdichip.com/Drivers/VCP.htm)
 
