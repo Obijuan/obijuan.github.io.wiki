@@ -66,9 +66,13 @@ Seleccionar un poco más abajo el paquete **mingw32-gcc-g++**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-14.png)
 
-Se empezarán a instalar todos los paquetes
+Se empezarán a **instalar todos los paquetes**
 
-![]()
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-15.png)
+
+Al cabo de unos minutos ya estarán todos instalados. Pinchamos en el **botón de close**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-16.png)
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
