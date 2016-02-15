@@ -169,6 +169,8 @@ libusb/libusb-1.0.la
 libusb/libusb-1.0.dll
 ```
 
+make install
+
 
 
 # Referencias
