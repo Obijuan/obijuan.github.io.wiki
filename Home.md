@@ -10,6 +10,8 @@
 ```
 git clone git://developer.intra2net.com/libftdi
 cd libftdi
+mkdir build
+cd build
 ```
 
 
