@@ -162,6 +162,14 @@ Se arregla fácilmente escribiendo esta línea:
 ```
 En la línea 35 del fichero os/windows_nt_common.c
 
+Al terminar, se habrán generado las siguientes bibliotecas:
+```
+libusb/libusb-1.0.lo
+libusb/libusb-1.0.la
+libusb/libusb-1.0.dll
+```
+
+
 
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
