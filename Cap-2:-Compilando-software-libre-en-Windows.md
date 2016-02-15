@@ -74,5 +74,42 @@ Al cabo de unos minutos ya estarán todos instalados. Pinchamos en el **botón d
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-16.png)
 
+# Configuración
+
+Antes de empezar a compilar hay que **configurar el PATH**, para incluir el acceso a las nuevas herramientas instaladas y crear un **acceso directo a la consola msys**, que es la que utilizaremos para compilar
+
+## Variable de entorno PATH
+
+Para modificar las variables de entorno en Windows abrimos el menú principal y escribimos "env" en la entrada de búsqueda inferior
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-17.png)
+
+Pinchamos en la segunda opción que aparece: "**Edit de System environment variables**"
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-18.png)
+
+Se nos abre el panel de **configuración del sistema**, en la pestaña avanzado. Pinchamos en el botón que dice "**Environment variables**"
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-19.png)
+
+Se nos abre la ventana de las **variables de entorno**. Seleccionamos **PATH** y pinchamos en **edit**. 
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-20.png)
+
+En el valor de la variable, nos vamos al final e introducimos el path donde se encuentran los binarios de mingw, que es:  **C:\MinGW\bin** . No olvidar poner el caracter ";" como separador con el resto de directorios
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-21.png)
+
+Por último **abrimos la línea de comandos** y comprobamos que el **compilador gcc** está instalado y accesible desde path. Para ello tecleamos "**gcc --version**"
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-windows7/images/qemu-windows7-mingw-22.png)
+
+**¡Las herramientas Mingw están configuradas!**. Durante nuestras compilaciones es muy normal tener que instalar más paquetes. El proceso es el mismo que el que se ha descrito aquí: se seleccionan los paquetes a instalar y se aplican los cambios
+
+## Consola msys
+
+Mingw incluye una consola propio, **msys**, con estilo Unix/Linux, que nos facilita las cosas a la hora de compilar. Para tener acceso a ella creamos un enlace desde el escritorio
+
+
 # Referencias
 * [Entorno de desarrolllo Mingw](http://www.mingw.org/)
