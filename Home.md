@@ -38,3 +38,5 @@ qemu-system-x86_64 -enable-kvm -m 2048 -vga std -daemonize -soundhw ac97 -usb -d
 ```
 git clone https://github.com/cliffordwolf/icestorm.git
 ```
+
+# Ubuntu en QEMU
