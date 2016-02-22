@@ -40,3 +40,5 @@ git clone https://github.com/cliffordwolf/icestorm.git
 ```
 
 # Ubuntu en QEMU
+
+[Download the Ubuntu 15.10 iso (64-bits)](http://www.ubuntu.com/download/desktop/thank-you?country=ES&version=15.10&architecture=amd64)
