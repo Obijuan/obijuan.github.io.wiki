@@ -38,19 +38,3 @@ qemu-system-x86_64 -enable-kvm -m 2048 -vga std -daemonize -soundhw ac97 -usb -d
 ```
 git clone https://github.com/cliffordwolf/icestorm.git
 ```
-
-# Ubuntu en QEMU
-
-[Download the Ubuntu 15.10 iso (64-bits)](http://www.ubuntu.com/download/desktop/thank-you?country=ES&version=15.10&architecture=amd64)
-
-Seguir los mismos pasos que las notas del capítulo 1, pero usando la imagen iso de ubuntu
-
-* **Crear el directorio machines/ubuntu** y entrar en él
-
-```
-cd machines
-mkdir ubuntu
-cd ubuntu
-```
-* **Crear un disco de 10GB**:
-
