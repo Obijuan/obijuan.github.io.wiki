@@ -45,7 +45,7 @@ Arrancamos la máquina virtual con este comando:
 ```
 qemu-system-x86_64 -enable-kvm -m 2048 -vga std -daemonize ~/machines/ubuntu/disk-ubuntu-15.10-ini.qcow2
 ```
-Sin embargo, la resolución que se obtiene es de 800x600 sin posibilidad de aumentarla desde el configurador hardware. La solución parece estar en utilizar una vga distinta. Lanzando la máquina con este comando se consigue una resolución de 1024x768 con posibilidad de subirla desde el configurador
+Sin embargo, la **resolución** que se obtiene es de **800x600** sin posibilidad de aumentarla desde el configurador hardware. La solución es utilizar el parámetro -vga qxl en vez de -vga std. Se consigue una **resolución de 1024x768** con posibilidad de subirla desde el configurador
 
 ```
 qemu-system-x86_64 -enable-kvm -m 2048 -vga qxl -daemonize ~/machines/ubuntu/disk-ubuntu-15.10-ini.qcow2
