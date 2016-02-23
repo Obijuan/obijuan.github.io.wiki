@@ -6,7 +6,7 @@ En este capítulo instalaremos una distribución **GNU/Linux/Ubuntu 15.10** (per
 
 # Instalando y configurando QEMU
 
-Seguiremos los mismos pasos descritos en el [Capítulo 1](https://github.com/Obijuan/obijuan.github.io/wiki/Cap-1:-Windows-en-QEmu), pero usando la imagen de Ubuntu 15.10 en vez de windows. También usaremos un tamaño de disco de 10GB, en vez de 40GB
+Seguiremos los mismos pasos descritos en el [Capítulo 1](https://github.com/Obijuan/obijuan.github.io/wiki/Cap-1:-Windows-en-QEmu), pero usando la imagen de **Ubuntu 15.10** en vez de windows. También usaremos un tamaño de disco de **10GB**, en vez de 40GB
 
 # Instalando ubuntu 15.10 en QEMU
 
