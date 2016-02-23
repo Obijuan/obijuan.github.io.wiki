@@ -37,7 +37,7 @@ $ mv $HOME/Downloads/ubuntu-15.10-desktop-amd64.iso .
 
 En mi caso usaré 2GB de memoria (-m 2048), pero esto se puede ampliar (por ejemplo 4G: -4096). Lanzamos la máquina con este comando:
 ```
-$ qemu-system-x86_64 -enable-kvm -m 2048 -cdrom ubuntu-15.10-desktop-amd64.iso -boot d disk-ubuntu-15.10-ini.qcow2
+$ qemu-system-x86_64 -enable-kvm -m 2048 -vga std -cdrom ubuntu-15.10-desktop-amd64.iso -boot d disk-ubuntu-15.10-ini.qcow2
 ```
 # Arrancando ubuntu
 
