@@ -22,3 +22,14 @@ mkdir ubuntu
 cd ubuntu
 ```
 * **Crear un disco de 10GB**:
+```
+qemu-img create -f qcow2 disk-ubuntu-15.10-ini.qcow2 10G
+```
+El disco lo llamamos **disk-ubuntu-15.10-ini.qcow2** ya que contendrá un **ubuntu-15.10 limpito**
+
+* **Mover la imagen iso al directorio machines/ubuntu**
+
+En mi caso la iso descargada está en $HOME/Downloads:
+```
+$ mv $HOME/Downloads/ubuntu-15.10-desktop-amd64.iso .
+```
