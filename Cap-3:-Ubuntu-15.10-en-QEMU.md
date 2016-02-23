@@ -2,11 +2,17 @@
 
 En el desarrollo de algunas aplicaciones es muy útil **disponer de una máquina virtual con un linux "limpio"** rencién instalado, para hacer pruebas. En mi caso lo necesito para probar si los scripts de cross-compilación automática de los proyectos [libusb-cross-builder](https://github.com/bqlabs/libusb-cross-builder) y [libftdi-cross-builder](https://github.com/bqlabs/libftdi-cross-builder) funcionan correctamente en una máquina limpia
 
-# Notas
+En este capítulo instalaremos una distribución **GNU/Linux/Ubuntu 15.10** (pero es válido para cualquier otra) en la máquina virtual de [QEMU](http://wiki.qemu.org) y la ejecutaremos
 
-[Download the Ubuntu 15.10 iso (64-bits)](http://www.ubuntu.com/download/desktop/thank-you?country=ES&version=15.10&architecture=amd64)
+# Instalando y configurando QEMU
 
-Seguir los mismos pasos que las notas del capítulo 1, pero usando la imagen iso de ubuntu
+Seguiremos los mismos pasos descritos en el [Capítulo 1](https://github.com/Obijuan/obijuan.github.io/wiki/Cap-1:-Windows-en-QEmu), pero usando la imagen de Ubuntu 15.10 en vez de windows. También usaremos un tamaño de disco de 10GB, en vez de 40GB
+
+# Instalando ubuntu 15.10 en QEMU
+
+* **Descargar la imagen iso con ubuntu 15.10**: 
+
+ Primero descargaremos la [Imagen iso the Ubuntu 15.10](http://www.ubuntu.com/download/desktop/thank-you?country=ES&version=15.10&architecture=amd64) (64-bits). Ese enlace puede cambiar con el tiempo. En el futuro se puede buscar directametne en la [página de Ubuntu](http://www.ubuntu.com/)
 
 * **Crear el directorio machines/ubuntu** y entrar en él
 
