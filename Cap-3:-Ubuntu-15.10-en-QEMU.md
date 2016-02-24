@@ -70,3 +70,8 @@ Cuando necesitemos hacer nuevas pruebas partiendo de cero, repetimos este proces
 
 * http://www.linux-kvm.org/page/SPICE
 
+# Notas
+Hay un bug en la ejecución de imágenes de linux de 32 bits. Para que funcionen bien hay que poner -cpu host : 
+```
+qemu-system-x86_64 -enable-kvm -cpu host -m 2048 -vga qxl -daemonize ~/machines/ubuntu/disk-ubuntu-15.10-32.qcow2
+```
