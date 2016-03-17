@@ -1,7 +1,7 @@
 # Mis notas
 
 ## Compilando paquetes de ubuntu
-
+TODO
 
 ### Referencias
 
