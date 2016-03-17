@@ -1,7 +1,8 @@
 # Mis notas
 
 ## Compilando paquetes de ubuntu
-TODO
+
+Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que es para consola
 
 ### Referencias
 
