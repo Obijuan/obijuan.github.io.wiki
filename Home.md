@@ -4,6 +4,12 @@
 
 Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que es para consola
 
+* **Instalamos las herramientas para compilar**:
+
+```
+sudo apt-get install build-essential
+```
+
 * **Obtenemos las fuentes** ejecutando este comando:
 
 ```
@@ -14,8 +20,6 @@ $ apt-get source sl
 ```
 $ sudo apt-get build-dep sl
 ```
-
-
 
 ### Referencias
 
