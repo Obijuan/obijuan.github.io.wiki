@@ -4,7 +4,7 @@
 
 Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que es para consola
 
-* Obtenemos las fuentes ejecutando este comando:
+* **Obtenemos las fuentes** ejecutando este comando:
 
 ```
 $ apt-get source sl
