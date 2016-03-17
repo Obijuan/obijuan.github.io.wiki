@@ -21,6 +21,20 @@ $ apt-get source sl
 $ sudo apt-get build-dep sl
 ```
 
+* **Entrar en el directorio del paquete**:
+
+```
+$ cd sl-3.03/
+```
+
+* **Compilar**:
+
+```
+$ dpkg-buildpackage -rfakeroot -uc -b
+```
+
+En el directorio superior nos aparece el paquete **sl_3.03-17_amd64.deb** compilado, listo para ser instalado
+
 ### Referencias
 
 * [Ubuntu package search](http://packages.ubuntu.com/)
