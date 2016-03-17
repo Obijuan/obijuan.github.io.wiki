@@ -10,6 +10,13 @@ Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que 
 $ apt-get source sl
 ```
 
+* **Instalamos sus dependencias para compilar**:
+```
+$ sudo apt-get build-dep sl
+```
+
+
+
 ### Referencias
 
 * [Ubuntu package search](http://packages.ubuntu.com/)
