@@ -16,7 +16,7 @@ sudo apt-get install build-essential dpkg-dev
 $ apt-get source sl
 ```
 
-* **Instalamos sus dependencias para compilar**:
+* **Instalamos sus dependencias para que compile**:
 ```
 $ sudo apt-get build-dep sl
 ```
