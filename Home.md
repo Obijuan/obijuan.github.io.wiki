@@ -35,6 +35,10 @@ $ dpkg-buildpackage -rfakeroot -uc -b
 
 En el directorio superior nos aparece el paquete **sl_3.03-17_amd64.deb** compilado, listo para ser instalado
 
+## Cross-compilando paquetes para ubuntu phone
+
+TODO
+
 ### Referencias
 
 * [Ubuntu package search](http://packages.ubuntu.com/)
