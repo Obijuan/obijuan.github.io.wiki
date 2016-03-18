@@ -37,7 +37,76 @@ En el directorio superior nos aparece el paquete **sl_3.03-17_amd64.deb** compil
 
 ## Cross-compilando paquetes para ubuntu phone
 
-TODO
+* Nos situamos en el directorio raiz desde donde hemos descargado el paquete sl:
+
+```
+$ pwd
+/home/obijuan/development/debian-packages
+$ ls *.dsc
+sl_3.03-17.dsc
+```
+
+* Instalamos las utilidades para cross-compilar:
+
+```
+$ sudo apt-get install ubuntu-dev-tools
+```
+
+* Generamos la firma. Sólo se hace una vez:
+```
+$ gpg --gen-key --no-use-agent
+[...]
+$ sbuild-update --keygen
+```
+
+* Configurar el entorno para cross-compilar. La arquitectura destino es **armhf**:
+```
+$ mk-sbuild --skip-proposed --target armhf vivid
+```
+
+* Hacer la cross-compilación!
+
+```
+$ sbuild -A -d vivid --host armhf sl_3.03-17.dsc
+```
+Al terminar nos habrá generado, entre otros, el fichero **sl_3.03-17_armhf.deb** con el paquete cross-compilado
+
+* Copiar el paquete sl_3.03-17_armhf.deb al directorio Download de ubuntu phone
+
+* Instalar el paquete:
+
+Abrir phablet-shell y entrar en el directorio Download:
+
+```
+phablet@ubuntu-phablet:~$ cd Downloads/
+phablet@ubuntu-phablet:~/Downloads$ ls
+sl_3.03-17_armhf.deb
+phablet@ubuntu-phablet:~/Downloads$
+```
+
+Lo instalamos con:
+
+```
+phablet@ubuntu-phablet:~/Downloads$ sudo dpkg -i sl_3.03-17_armhf.deb
+```
+
+* Ejecutar sl:
+
+El ejecutable se instala en /usr/games (no está en el path):
+
+```
+phablet@ubuntu-phablet:~/Downloads$ /usr/games/sl
+```
+Veremos la máquina pasar :-)
+
+IMAGEN
+
+* Ejecutar en local en el ubuntu phone:
+
+Desde el terminal local de ubuntu phone hacemos lo mismo. En este vídeo se puede ver el resultado:
+
+Video
+
 
 ### Referencias
 
