@@ -101,11 +101,12 @@ Veremos la máquina pasar :-)
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/ubuntu-phone-cross-compiling/ubuntu-phone-sl-cmd-1.png)
 
-* Ejecutar en local en el ubuntu phone:
+* **Ejecutar en local en el ubuntu phone**:
 
 Desde el terminal local de ubuntu phone hacemos lo mismo. En este vídeo se puede ver el resultado:
 
-Video
+[![Click to see the youtube video](http://img.youtube.com/vi/yHevtrA6ZIs/0.jpg)](https://www.youtube.com/watch?v=yHevtrA6ZIs)
+
 
 
 ### Referencias
