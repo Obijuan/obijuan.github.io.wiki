@@ -90,7 +90,7 @@ Lo instalamos con:
 phablet@ubuntu-phablet:~/Downloads$ sudo dpkg -i sl_3.03-17_armhf.deb
 ```
 
-* Ejecutar sl:
+* **Ejecutar sl**:
 
 El ejecutable se instala en /usr/games (no está en el path):
 
@@ -99,7 +99,7 @@ phablet@ubuntu-phablet:~/Downloads$ /usr/games/sl
 ```
 Veremos la máquina pasar :-)
 
-IMAGEN
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/ubuntu-phone-cross-compiling/ubuntu-phone-sl-cmd-1.png)
 
 * Ejecutar en local en el ubuntu phone:
 
