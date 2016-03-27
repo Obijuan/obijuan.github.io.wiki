@@ -7,7 +7,7 @@ Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que 
 * **Instalamos las herramientas para compilar**:
 
 ```
-sudo apt-get install build-essential dpkg-dev
+sudo apt-get install build-essential dpkg-dev sbuild
 ```
 
 * **Obtenemos las fuentes** ejecutando este comando:
