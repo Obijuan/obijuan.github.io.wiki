@@ -7,7 +7,7 @@ Como paquete ejemplo, elegimos el [sl](http://packages.ubuntu.com/wily/sl), que 
 * **Instalamos las herramientas para compilar**:
 
 ```
-sudo apt-get install build-essential dpkg-dev sbuild
+sudo apt-get install build-essential dpkg-dev 
 ```
 
 * **Obtenemos las fuentes** ejecutando este comando:
@@ -49,7 +49,7 @@ sl_3.03-17.dsc
 * Instalamos las utilidades para cross-compilar:
 
 ```
-$ sudo apt-get install ubuntu-dev-tools
+$ sudo apt-get install ubuntu-dev-tools sbuild
 ```
 
 * Generamos la firma. Sólo se hace una vez:
