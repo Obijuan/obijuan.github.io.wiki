@@ -98,3 +98,16 @@ reading ramdisk from initrd.img
 Writing Boot Image boot.img
 ```
 
+* Flashear la imagen:
+
+Arrancar en el modo fast-boot y ejecutar el comando:
+
+```
+$ fastboot flash boot boot.img
+< waiting for device >
+sending 'boot' (10006 KB)...
+OKAY [  0.360s]
+writing 'boot'...
+OKAY [  1.042s]
+finished. total time: 1.402s
+```
