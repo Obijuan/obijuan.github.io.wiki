@@ -40,5 +40,5 @@ phablet@ubuntu-phablet:~$ sudo dmesg
 ```
 ## Paso 2: Cross-compilar kernel ubuntu phone
 
-Las fuentes del kernel del ubuntu-phone están en este repo: [Aquaris-E4.5 Ubuntu](https://github.com/bq/aquaris-E4.5/tree/aquaris-E4.5-ubuntu-master)
+Las **fuentes del kernel** del **ubuntu-phone** están en este repo: [Aquaris-E4.5 Ubuntu](https://github.com/bq/aquaris-E4.5/tree/aquaris-E4.5-ubuntu-master)
 
