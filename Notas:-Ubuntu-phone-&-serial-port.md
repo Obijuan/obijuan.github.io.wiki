@@ -159,3 +159,12 @@ Parece claro. Hay que modificar el fichero project de krilling.
 
 https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/mediatek/config/krillin/autoconfig/kconfig/project
 
+En la línea 1725 añado esto:
+```
+#
+# USB port drivers
+#
+CONFIG_USB_SERIAL=y
+CONFIG_USB_SERIAL_FTDI_SIO=y
+```
+
