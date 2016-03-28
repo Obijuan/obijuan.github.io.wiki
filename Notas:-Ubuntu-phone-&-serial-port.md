@@ -38,3 +38,7 @@ phablet@ubuntu-phablet:~$ sudo dmesg
 [42595.895635] [USBPHY]slew calibration:FM_OUT =328,x=4195,value=4
 [42596.484460] usb 1-1: new full-speed USB device number 4 using musb-hdrc
 ```
+## Paso 2: Cross-compilar kernel ubuntu phone
+
+Las fuentes del kernel del ubuntu-phone están en este repo: [Aquaris-E4.5 Ubuntu](https://github.com/bq/aquaris-E4.5/tree/aquaris-E4.5-ubuntu-master)
+
