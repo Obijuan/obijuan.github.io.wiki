@@ -124,3 +124,7 @@ phablet@ubuntu-phablet:~$
 
 Es la fecha y hora de la generación de la imagen del kernel. ¡Se nos ha compilado y grabado el kernel! :-)
 
+## Paso 3: Configurar drivers del puerto serie en kernel
+
+??
+
