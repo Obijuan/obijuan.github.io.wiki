@@ -144,7 +144,16 @@ obj-$(CONFIG_USB_OTG_UTILS)	+= otg.o
 Es decir, que sólo se genera el fichero otg.o si la etiqueta CONFIG_USB_OTG_UTILS está puesta a y.
 Vamos a ver dónde se define esta etiqueta
 
+```
+obijuan@bq-dagobah ~/development/aquaris-E4.5
+$ grep -R CONFIG_USB_OTG_UTILS * > test.txt
+```
 
+Y entre toda la información encontramos estas líneas:
 
-
+```
+mediatek/config/mt6582/autoconfig/kconfig/platform:CONFIG_USB_OTG_UTILS=y
+mediatek/config/krillin/autoconfig/kconfig/project:CONFIG_USB_OTG_UTILS=y
+```
+Parece claro. Hay que modificar el fichero project de krilling.
 
