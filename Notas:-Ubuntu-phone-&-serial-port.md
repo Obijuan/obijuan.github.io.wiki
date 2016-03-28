@@ -111,3 +111,16 @@ writing 'boot'...
 OKAY [  1.042s]
 finished. total time: 1.402s
 ```
+
+* Arrancar:
+
+Al arrancar y abrir una terminal tenemos:
+
+```
+phablet@ubuntu-phablet:~$ uname -a
+Linux ubuntu-phablet 3.4.67 #1 SMP PREEMPT Mon Mar 28 12:20:45 CEST 2016 1.2.1_20140721-1138 armv7l armv7l armv7l GNU/Linux
+phablet@ubuntu-phablet:~$
+```
+
+Es la fecha y hora de la generación de la imagen del kernel. ¡Se nos ha compilado y grabado el kernel! :-)
+
