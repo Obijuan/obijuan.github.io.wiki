@@ -135,6 +135,14 @@ Donde??
 
 Para saberlo, vamos a seguir la pista a un driver que se haya compilado.  Elegimos otg, que está dentro de usb. Los ficheros .o compilados se encuentran en este enlace: **aquaris-E4.5/out/target/product/krillin/obj/KERNEL_OBJ/drivers/usb/otg**. Elegimos el otg.o, cuyas fuentes están aquí: https://github.com/bq/aquaris-E4.5/tree/aquaris-E4.5/kernel/drivers/usb/otg 
 
+Mirando en el Makefile de ese directorio, vemos esto en la línea 9:
+
+```
+obj-$(CONFIG_USB_OTG_UTILS)	+= otg.o
+```
+
+Es decir, que sólo se genera el fichero otg.o si la etiqueta CONFIG_USB_OTG_UTILS está puesta a y.
+Vamos a ver dónde se define esta etiqueta
 
 
 
