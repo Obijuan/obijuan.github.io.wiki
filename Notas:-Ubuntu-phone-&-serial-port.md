@@ -127,8 +127,9 @@ Es la fecha y hora de la generación de la imagen del kernel. ¡Se nos ha compil
 ## Paso 3: Configurar drivers del puerto serie en kernel
 
 objetivo: Activar estas opciones en el fichero de configuración:
-USB_SERIAL_FTDI_SIO 
-USB_SERIAL 
+
+USB_SERIAL_FTDI_SIO  
+USB_SERIAL  
 
 Donde??
 
