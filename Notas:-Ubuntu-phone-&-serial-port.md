@@ -87,4 +87,14 @@ Checking memory usage DONE!
                     ==> [OK]    2016/03/28 12:21:01
 ```
 
+* Crear la imagen para flashearla:
+
+```
+$ cd testboot
+$ ./mkbootimg.sh krillin
+reading config file bootimg.cfg
+reading kernel from ../out/target/product/krillin/kernel_krillin.bin
+reading ramdisk from initrd.img
+Writing Boot Image boot.img
+```
 
