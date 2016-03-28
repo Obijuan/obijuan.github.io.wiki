@@ -168,3 +168,26 @@ CONFIG_USB_SERIAL=y
 CONFIG_USB_SERIAL_FTDI_SIO=y
 ```
 
+Sin embargo, al compilar se produce este error:
+
+```
+USB Serial Converter support (USB_SERIAL) [Y/n/m/?] y
+  USB Serial Console device support (USB_SERIAL_CONSOLE) [N/y/?] (NEW) aborted!
+
+Console input/output is redirected. Run 'make oldconfig' to update configuration.
+
+/home/obijuan/development/aquaris-E4.5/kernel/scripts/kconfig/Makefile:33: recipe for target 'silentoldconfig' failed
+make[5]: *** [silentoldconfig] Error 1
+/home/obijuan/development/aquaris-E4.5/kernel/Makefile:507: recipe for target 'silentoldconfig' failed
+make[4]: *** [silentoldconfig] Error 2
+make[3]: *** No rule to make target 'include/config/auto.conf', needed by 'include/config/kernel.release'.  Stop.
+Makefile:130: recipe for target 'sub-make' failed
+make[2]: *** [sub-make] Error 2
+out/target/product/krillin/obj/KERNEL_OBJ/kernel_krillin.bin does NOT exist!
+cp: cannot stat ‘out/target/product/krillin/obj/KERNEL_OBJ/kernel_krillin.bin’: No such file or directory
+                    ==> [FAIL]  2016/03/28 17:20:35
+mediatek/build/makemtk.mk:845: recipe for target 'kernel' failed
+make[1]: *** [kernel] Error 1
+mediatek/build/makemtk.mk:529: recipe for target 'remake' failed
+make: *** [remake] Error 2
+```
