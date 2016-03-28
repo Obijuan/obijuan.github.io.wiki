@@ -22,4 +22,19 @@ Ya tenemos localizados los 2 drivers necesarios:  **usbserial** y **ftdi_sio**
 
 Buscando en [ubuntu packages](http://packages.ubuntu.com/), nos encontramos con que los ficheros: **/lib/modules/4.2.0-16-generic/kernel/drivers/usb/serial/ftdi_sio.ko** y **/lib/modules/4.2.0-16-generic/kernel/drivers/usb/serial/usbserial.ko** se encuentra en el paquete [linux-image-extra-4.2.0-16-generic](http://packages.ubuntu.com/wily/linux-image-extra-4.2.0-16-generic)
 
+Al realizar lo mismo en un ubuntu phone, no aparecen estos drivers:
 
+```
+phablet@ubuntu-phablet:~$ lsmod
+Module                  Size  Used by
+phablet@ubuntu-phablet:~$
+```
+
+Al conectar la zum sigue sin aparecer nada. Si ejecutamos el comando **dmesg**, aparece esto al final:
+
+```
+phablet@ubuntu-phablet:~$ sudo dmesg
+[...]
+[42595.895635] [USBPHY]slew calibration:FM_OUT =328,x=4195,value=4
+[42596.484460] usb 1-1: new full-speed USB device number 4 using musb-hdrc
+```
