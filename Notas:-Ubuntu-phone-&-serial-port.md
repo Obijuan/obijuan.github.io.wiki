@@ -258,3 +258,14 @@ CONFIG_USB_SERIAL_QUATECH2=n
 CONFIG_USB_SERIAL_QUATECH_USB2=n
 ```
 
+y.... siiiiiiiiiiiiiiiiiiiiii!!!! Ha compilado!!!!!!!!!!!!!!!!!!!
+
+```
+ OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
+**** Successfully built kernel ****
+**** Generate download images ****
+Checking memory usage DONE!
+                    ==> [OK]    2016/03/28 17:49:12
+```
+
