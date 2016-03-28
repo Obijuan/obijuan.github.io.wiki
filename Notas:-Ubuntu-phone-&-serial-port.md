@@ -42,3 +42,6 @@ phablet@ubuntu-phablet:~$ sudo dmesg
 
 Las **fuentes del kernel** del **ubuntu-phone** están en este repo: [Aquaris-E4.5 Ubuntu](https://github.com/bq/aquaris-E4.5/tree/aquaris-E4.5-ubuntu-master)
 
+Los ficheros de los módulos están localizados:
+* [ftdi_sio.c](https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/kernel/drivers/usb/serial/ftdi_sio.c): 
+* [usb-serial.c](https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/kernel/drivers/usb/serial/usb-serial.c)
