@@ -69,3 +69,10 @@ $ cd aquaris-E4.5/
 $ git checkout aquaris-E4.5-ubuntu-master
 ```
 
+* Build the kernel:
+
+```
+$ ./makeMtk -t krillin n k
+```
+
+
