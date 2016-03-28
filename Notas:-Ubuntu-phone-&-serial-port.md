@@ -75,4 +75,16 @@ $ git checkout aquaris-E4.5-ubuntu-master
 $ ./makeMtk -t krillin n k
 ```
 
+Si todo va bien se obtendrá un mensaje final como este:
+
+```
+[...]
+  OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
+**** Successfully built kernel ****
+**** Generate download images ****
+Checking memory usage DONE!
+                    ==> [OK]    2016/03/28 12:21:01
+```
+
 
