@@ -55,3 +55,11 @@ Inicialmente vamos a probar una compilación del repo tal cual, a ver qué pasa.
 ```
 $ git clone https://github.com/bq/aquaris-E4.5.git
 ```
+
+* Entrar y cambiar a la rama de ubuntu:
+
+```
+$ cd aquaris-E4.5/
+$ git checkout aquaris-E4.5-ubuntu-master
+```
+
