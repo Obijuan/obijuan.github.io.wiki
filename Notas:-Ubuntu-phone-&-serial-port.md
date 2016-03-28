@@ -51,6 +51,12 @@ Dudas:
 
 Inicialmente vamos a probar una compilación del repo tal cual, a ver qué pasa. Seguimos las instrucciones del Readme:
 
+* Instalar dependencias:
+
+```
+$ sudo apt-get install gcc-arm-linux-androideabi abootimg
+```
+
 * Clonar repo:
 ```
 $ git clone https://github.com/bq/aquaris-E4.5.git
