@@ -157,3 +157,5 @@ mediatek/config/krillin/autoconfig/kconfig/project:CONFIG_USB_OTG_UTILS=y
 ```
 Parece claro. Hay que modificar el fichero project de krilling.
 
+https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/mediatek/config/krillin/autoconfig/kconfig/project
+
