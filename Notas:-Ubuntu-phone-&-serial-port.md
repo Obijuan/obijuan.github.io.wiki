@@ -20,3 +20,6 @@ usbserial              53248  1 ftdi_sio
 
 Ya tenemos localizados los 2 drivers necesarios:  **usbserial** y **ftdi_sio**
 
+Buscando en [ubuntu packages](http://packages.ubuntu.com/), nos encontramos con que el fichero: **/lib/modules/4.2.0-16-generic/kernel/drivers/usb/serial/ftdi_sio.ko** se encuentra en el paquete [linux-image-extra-4.2.0-16-generic](http://packages.ubuntu.com/wily/linux-image-extra-4.2.0-16-generic)
+
+
