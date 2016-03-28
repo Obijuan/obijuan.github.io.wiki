@@ -45,3 +45,9 @@ Las **fuentes del kernel** del **ubuntu-phone** están en este repo: [Aquaris-E4
 Los ficheros de los módulos están localizados:
 * [ftdi_sio.c](https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/kernel/drivers/usb/serial/ftdi_sio.c) 
 * [usb-serial.c](https://github.com/bq/aquaris-E4.5/blob/aquaris-E4.5-ubuntu-master/kernel/drivers/usb/serial/usb-serial.c)
+
+Dudas:
+* ¿Cómo se configura para que se incluyan esos módulos?
+
+Inicialmente vamos a probar una compilación del repo tal cual, a ver qué pasa. Seguimos las instrucciones del Readme:
+
