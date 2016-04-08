@@ -119,4 +119,9 @@ Desde el terminal local de ubuntu phone hacemos lo mismo. En este vídeo se pued
 
 ## Trasteando con la tablet de ubuntu
 
+* **Problema**:
+Parto de una tablet ubuntu flahseada por Jesus. La conecto al PC y NO hace nada. No detecta ni siquiera que hay algo conectado al usb (ni con lsusb ni con dmesg desde el PC se ve nada). Está como deshabilitado
+
+
+
 
