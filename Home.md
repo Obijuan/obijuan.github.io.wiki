@@ -122,6 +122,11 @@ Desde el terminal local de ubuntu phone hacemos lo mismo. En este vídeo se pued
 * **Problema**:
 Parto de una tablet ubuntu flahseada por Jesus. La conecto al PC y NO hace nada. No detecta ni siquiera que hay algo conectado al usb (ni con lsusb ni con dmesg desde el PC se ve nada). Está como deshabilitado
 
+Como no tenemos acceso a la tablet, para ponerla en modo escritura y poder instalar con apt-get install, hay que ejecutar el siguiente comando desde la terminal de la tablet:
+
+```
+phabet@ubuntu-phablet:~$ touch /userdata/.writable_image
+```
 
 
 
