@@ -128,5 +128,7 @@ Como no tenemos acceso a la tablet, para ponerla en modo escritura y poder insta
 phabet@ubuntu-phablet:~$ touch /userdata/.writable_image
 ```
 
+Lo siguiente es conseguir acceder por ssh
+
 
 
