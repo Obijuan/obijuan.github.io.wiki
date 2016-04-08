@@ -117,3 +117,6 @@ Desde el terminal local de ubuntu phone hacemos lo mismo. En este vídeo se pued
 * [Simple Build](https://wiki.ubuntu.com/SimpleSbuild)
 * [Cross-compile](https://wiki.ubuntu.com/Touch/CrossCompile)
 
+## Trasteando con la tablet de ubuntu
+
+
