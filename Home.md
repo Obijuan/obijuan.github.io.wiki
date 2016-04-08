@@ -132,6 +132,7 @@ Lo siguiente es conseguir acceder por ssh
 
 $ android-gadget-service enable ssh
 
+No consigo conectarme de ninguna de las maneras...
 
 
 ### Referencias
