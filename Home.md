@@ -130,5 +130,10 @@ phabet@ubuntu-phablet:~$ touch /userdata/.writable_image
 
 Lo siguiente es conseguir acceder por ssh
 
+$ android-gadget-service enable ssh
 
+
+
+### Referencias
+* [Gitbook: BQ Aquaris E 4.5 Ubuntu phone](https://gurucubano.gitbooks.io/bq-aquaris-e-4-5-ubuntu-phone/content/en//chapter1.html)
 
