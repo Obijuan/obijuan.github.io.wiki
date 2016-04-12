@@ -1,4 +1,15 @@
-TODO
+## Crear entorno nuevo
+```
+$ cd venvs
+$ virtualenv pio1
+```
+Crea el entorno pio1 en el directorio venvs
+
+## Activar un entorno creado
+
+```
+$ source ~/venvs/pio1/bin/activate
+```
 
 ## Referencias
 
