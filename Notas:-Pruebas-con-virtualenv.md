@@ -10,6 +10,11 @@ Crea el entorno pio1 en el directorio venvs
 ```
 $ source ~/venvs/pio1/bin/activate
 ```
+## Desactivar entorno actual
+
+```
+deactivate
+```
 
 ## Referencias
 
