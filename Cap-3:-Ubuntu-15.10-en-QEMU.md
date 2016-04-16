@@ -112,7 +112,16 @@ Al cabo de unos segundos aparece la **ventana de login**:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-15.png)
 
+y al entrar vemos el escritorio de ubuntu 15.10:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-16.png)
+
 ## Configurando la resolución de la pantalla
+
+Para poner una resolución mayor, abrimos el menú de la configuración del sistema (System Settings)
+
+![]()
+
 
 ## Cerrando la máquina virtual
 
