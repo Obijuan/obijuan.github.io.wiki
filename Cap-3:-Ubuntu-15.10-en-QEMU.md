@@ -66,9 +66,15 @@ Pinchamos en **install now**. Antes de realizar la instalación nos informa de l
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-7.png)
 
-Piinchamos en **Continue** para que comience la instalación:
+Pinchamos en **Continue**. En la siguiente pantalla indicamos nuestra zona horaria:
 
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-8.png)
 
+Pinchamos en **Continue**. Ahora seleccionamos el teclado. Se pueden hacer pruebas escribiendo en el campo inferior, para comprobar que detecta el teclado correctamente:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-9.png)
+
+Pinchamos en **Continue**. 
 
 # Arrancando ubuntu
 
