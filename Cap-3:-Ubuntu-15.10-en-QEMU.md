@@ -108,6 +108,10 @@ Sin embargo, la **resolución** que se obtiene es de **800x600** sin posibilidad
 qemu-system-x86_64 -enable-kvm -m 2048 -vga qxl -daemonize ~/machines/ubuntu/disk-ubuntu-15.10-ini.qcow2
 ```
 
+Al cabo de unos segundos aparece la **ventana de login**:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-15.png)
+
 ## Configurando la resolución de la pantalla
 
 ## Cerrando la máquina virtual
