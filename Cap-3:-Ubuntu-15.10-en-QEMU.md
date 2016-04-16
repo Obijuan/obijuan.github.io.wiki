@@ -41,6 +41,15 @@ En mi caso usaré 2GB de memoria (-m 2048), pero esto se puede ampliar (por ejem
 ```
 $ qemu-system-x86_64 -enable-kvm -m 2048 -vga std -cdrom ubuntu-15.10-desktop-amd64.iso -boot d disk-ubuntu-15.10-ini.qcow2
 ```
+
+Aparecerá una pantalla como esta:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-2.png)
+
+A los pocos segundo aparecerá esta otra, indicando que está arrancando ubuntu 15.10:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-3.png)
+
 # Arrancando ubuntu
 
 Arrancamos la máquina virtual con este comando:
