@@ -2,7 +2,7 @@
 
 # Introducción
 
-En el desarrollo de algunas aplicaciones es muy útil **disponer de una máquina virtual con un linux "limpio"** rencién instalado, para hacer pruebas. En mi caso lo necesito para probar si los scripts de cross-compilación automática de los proyectos [libusb-cross-builder](https://github.com/FPGAwars/libusb-cross-builder) y [libftdi-cross-builder](https://github.com/bqlabs/libftdi-cross-builder) funcionan correctamente en una máquina limpia
+En el desarrollo de algunas aplicaciones es muy útil **disponer de una máquina virtual con un linux "limpio"** rencién instalado, para hacer pruebas. En mi caso lo necesito para probar si los scripts de cross-compilación automática de los proyectos [libusb-cross-builder](https://github.com/FPGAwars/libusb-cross-builder) y [libftdi-cross-builder](https://github.com/FPGAwars/libftdi-cross-builder) funcionan correctamente en una máquina limpia
 
 En este capítulo instalaremos una distribución **GNU/Linux/Ubuntu 15.10** (pero es válido para cualquier otra) en la máquina virtual de [QEMU](http://wiki.qemu.org) y la ejecutaremos
 
