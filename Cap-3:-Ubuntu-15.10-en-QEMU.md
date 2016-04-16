@@ -96,7 +96,7 @@ Pinchamos en "Restart now". Cuando en la pantalla aparezca este mensaje:
 
 Cerramos la ventana (equivalente a apagar la máquina)
 
-# Arrancando ubuntu
+# Arrancando ubuntu por primera vez
 
 Arrancamos la máquina virtual con este comando:
 ```
@@ -107,6 +107,11 @@ Sin embargo, la **resolución** que se obtiene es de **800x600** sin posibilidad
 ```
 qemu-system-x86_64 -enable-kvm -m 2048 -vga qxl -daemonize ~/machines/ubuntu/disk-ubuntu-15.10-ini.qcow2
 ```
+
+## Configurando la resolución de la pantalla
+
+## Cerrando la máquina virtual
+
 # Haciendo pruebas
 
 Para **mantener siempre la imagen inicial limpia**, la copiamos a un disco nuevo, **disk.qcow2**, que será nuestro disco de trabajo. Hacemos:
