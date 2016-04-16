@@ -54,6 +54,22 @@ Primero aparece un menú para **seleccionar el idioma** y elegir entre la opció
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-4.png)
 
+Pinchamos en **install ubuntu**. En la siguiente pantalla comprobamos que se cumplen todos los requisitos para su instalación: conexión a internet y que tenemos espacio disponible en el disco. Marcamos las dos casillas de verificación que nos aparecen
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-5.png)
+
+Pinchamos en **Continue**. Ahora marcamos la primera opción de instalación: borrar el disco e instalar ubuntu
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-6.png)
+
+Pinchamos en **install now**. Antes de realizar la instalación nos informa de las particiones que se van a crear en el disco
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-7.png)
+
+Piinchamos en **Continue** para que comience la instalación:
+
+
+
 # Arrancando ubuntu
 
 Arrancamos la máquina virtual con este comando:
