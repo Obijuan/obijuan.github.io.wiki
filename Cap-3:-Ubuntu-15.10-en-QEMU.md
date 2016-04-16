@@ -46,7 +46,7 @@ Aparecerá una pantalla como esta:
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-2.png)
 
-A los pocos segundo aparecerá esta otra, indicando que está arrancando ubuntu 15.10:
+A los pocos segundo aparecerá esta otra, indicando que está arrancando **ubuntu 15.10:**
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-3.png)
 
