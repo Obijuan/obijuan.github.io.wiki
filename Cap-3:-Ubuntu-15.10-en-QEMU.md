@@ -74,7 +74,27 @@ Pinchamos en **Continue**. Ahora seleccionamos el teclado. Se pueden hacer prueb
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-9.png)
 
-Pinchamos en **Continue**. 
+Pinchamos en **Continue**. En esta pantalla creamos el nombre del usuario (yo uso smith para las máquinas virtuales), el nombre de la máquina y la clave:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-10.png)
+
+Pinchamos en **Continue** y comienza la instalación:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-11.png)
+
+Parte de los paquetes se los baja de internet:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-12.png)
+
+Al finalizar nos aparece este mensaje:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-13.png)
+
+Pinchamos en "Restart now". Cuando en la pantalla aparezca este mensaje:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-14.png)
+
+Cerramos la ventana (equivalente a apagar la máquina)
 
 # Arrancando ubuntu
 
