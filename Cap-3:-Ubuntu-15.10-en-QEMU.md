@@ -50,6 +50,10 @@ A los pocos segundo aparecerá esta otra, indicando que está arrancando **ubunt
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-3.png)
 
+Primero aparece un menú para **seleccionar el idioma** y elegir entre la opción de ejecutar **ubuntu en modo live** o bien realizar la **instalación** directamente
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-4.png)
+
 # Arrancando ubuntu
 
 Arrancamos la máquina virtual con este comando:
