@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-1.png)
+
 # Introducción
 
 En el desarrollo de algunas aplicaciones es muy útil **disponer de una máquina virtual con un linux "limpio"** rencién instalado, para hacer pruebas. En mi caso lo necesito para probar si los scripts de cross-compilación automática de los proyectos [libusb-cross-builder](https://github.com/bqlabs/libusb-cross-builder) y [libftdi-cross-builder](https://github.com/bqlabs/libftdi-cross-builder) funcionan correctamente en una máquina limpia
