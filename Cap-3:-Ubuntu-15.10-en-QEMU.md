@@ -118,9 +118,9 @@ y al entrar vemos el escritorio de ubuntu 15.10:
 
 ## Configurando la resolución de la pantalla
 
-Para poner una resolución mayor, abrimos el menú de la configuración del sistema (System Settings)
+Para poner una resolución mayor, abrimos el menú de la configuración del sistema (System Settings), situado en la barra de la derecha
 
-![]()
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-17.png)
 
 
 ## Cerrando la máquina virtual
