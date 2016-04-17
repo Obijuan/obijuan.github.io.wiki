@@ -118,12 +118,35 @@ y al entrar vemos el escritorio de ubuntu 15.10:
 
 ## Configurando la resolución de la pantalla
 
-Para poner una resolución mayor, abrimos el menú de la configuración del sistema (System Settings), situado en la barra de la derecha
+Para poner una resolución mayor, abrimos el menú de la **configuración del sistema** (System Settings), situado en la barra de la derecha
 
 ![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-17.png)
 
+Pinchamos en la opción **displays**. La resolución actual es de 1024 x 768
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-18.png)
+
+Pinchamos en el botón de **resolution** y cambiamos a la nueva. Yo la he puesto en **1280 x 800**
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-19.png)
+
+Pinchamos en **apply**. Aparece una ventana de confirmación
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-20.png)
+
+Seleccionamos "**Keep this configuration**" y cerramos la ventana de configuración
+
+Abrimos una **terminal** (ctrl - alt T) y ejecutamos los comanos **uname -a** y **lsb_release -d**  para comprobar el kernel y la versión de linux que tenemos instalada
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-21.png)
 
 ## Cerrando la máquina virtual
+
+Para salir de la máquina virtual no podemos cerrar la ventana sin más, sino que lo tenemos que hacer como si se tratara de un ordenador real. Seleccionamos la opción de **shut-down** en el menú de la derecha de la barra superior:
+
+![](https://github.com/Obijuan/obijuan.github.io/raw/master/notes/qemu-ubuntu-15.10/images/qemu-ubuntu-15.10-22.png)
+
+La máquina virtual se cerrará sola
 
 # Haciendo pruebas
 
