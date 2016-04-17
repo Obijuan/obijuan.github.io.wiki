@@ -168,6 +168,14 @@ Cuando necesitemos hacer nuevas pruebas partiendo de cero, repetimos este proces
 
 * http://www.linux-kvm.org/page/SPICE
 
+# Autor
+
+* Juan González Gómez (Obijuan)
+
+# Licencia
+
+Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
 # Notas
 Hay un bug en la ejecución de imágenes de **linux de 32 bits**. Para que funcionen bien hay que poner **-cpu host** : 
 ```
