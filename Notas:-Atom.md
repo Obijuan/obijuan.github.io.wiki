@@ -9,7 +9,8 @@
 
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
-* **_Ctrl-F3_**: Ver todos los bookmarks
+* **_Ctrl-F2_**: Ver todos los bookmarks
+* **_F2_**: Navegar entre los bookmarks
 
 ## Tree-view
 Una vez que el tree-view tiene el foco (línea azul vertical), con el botón derecha aparecen opciones para añadir ficheros, crear directorios, borrar ficheros, etc... Muy útil si estás trabajando en entorno multiplataforma
