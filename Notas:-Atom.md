@@ -7,9 +7,19 @@
 * **_Ctrl_T_** : Abrir diálogo para búsqueda de ficheros en el proyecto actual
 * **_Ctrl_G_** : Ir a una posición indicada: 30:3
 
+### Movimiento texto
+* **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
+* **_Ctrl-Flecha abajo_**: Mover la línea actual hacia abajo
+
 ### Desplazamientos
 * **_Ctrl-Flecha derecha_** : Moverse una palabra a la derecha
 * **_Ctrl_Flecha izquierda_** : Moverse una palabra a la izquierda
+
+### Selección
+* **_Shift-Flecha derecha_**: Ampliar la seleccion al siguiente caracter
+* **_Shift-Flecha izquierda_**: Ampliar la selección al caracter anterior
+* **_Shift-Flecha arriba_**: Ampliar la seleccion a la linea superior
+* **_Shift-Flecha abajo_**: Ampliar la selección a la línea inferior
 
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
