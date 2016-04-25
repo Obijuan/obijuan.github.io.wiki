@@ -10,6 +10,7 @@
 ### Movimiento texto
 * **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
 * **_Ctrl-Flecha abajo_**: Mover la línea actual hacia abajo
+* **_Ctrl-J_**: Unir la línea de abajo con la actual
 
 ### Desplazamientos
 * **_Ctrl-Flecha derecha_** : Moverse una palabra a la derecha
