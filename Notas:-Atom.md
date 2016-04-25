@@ -9,6 +9,9 @@
 * **_Ctrl-F_** : Búsqueda y reemplazado. F3 para pasar al siguiente
 ** **_Ctrl-Shift-F_** : Búsqueda en todo el proyecto
 
+### Snippets
+* **_Ctrl-shift-A_**: Ver todos los snippets del fichero actual
+
 ### Movimiento texto
 * **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
 * **_Ctrl-Flecha abajo_**: Mover la línea actual hacia abajo
