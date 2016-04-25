@@ -51,5 +51,9 @@ Una vez que el tree-view tiene el foco (línea azul vertical), con el botón der
 Tiene una opción para obtener el path completo de un fichero
 Otra opción interesante es abrir el fichero en el explorador de ficheros!!!!
 
+## Creación snippets
+
+[Atom web](http://flight-manual.atom.io/using-atom/sections/snippets/)
+
 ## Referencias
 * [Manual de Atom](http://flight-manual.atom.io/)
