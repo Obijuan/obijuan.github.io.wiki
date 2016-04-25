@@ -9,6 +9,9 @@
 * **_Ctrl-F_** : Búsqueda y reemplazado. F3 para pasar al siguiente
 ** **_Ctrl-Shift-F_** : Búsqueda en todo el proyecto
 
+### Github
+* **Ctrl-Alt-Z**: Equivalente al comando git checkout HEAD — <path> and git reset HEAD — <path>
+
 ### Pane
 * **Ctrl-K, y luego flecha derecha**: Dividr el panel verticalmente
 * **Ctrl-K, y luego flecha abajo**: Divir el panel horizontalmente
