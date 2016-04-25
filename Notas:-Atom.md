@@ -30,6 +30,7 @@
 
 ### Multiples cursores
 * **_Ctrl+click_**: Crear un cursor nuevo
+* **_Ctrl+D_**: Seleccionar la siguiente palabra igual a la selección actual
 
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
