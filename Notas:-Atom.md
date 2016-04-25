@@ -5,6 +5,7 @@
 * **_Ctrl-s_** : Grabar fichero
 * **_Ctrl-\_** : Expandir/ocultar el arbol de ficheros (de la izquierda) (View/Toogle-tree-view)
 * **_Ctrl_T_** : Abrir diálogo para búsqueda de ficheros en el proyecto actual
+* **_Ctrl_G_** : Ir a una posición indicada: 30:3
 
 ## Tree-view
 Una vez que el tree-view tiene el foco (línea azul vertical), con el botón derecha aparecen opciones para añadir ficheros, crear directorios, borrar ficheros, etc... Muy útil si estás trabajando en entorno multiplataforma
