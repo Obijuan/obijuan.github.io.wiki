@@ -11,6 +11,7 @@
 
 ### Github
 * **Ctrl-Alt-Z**: Equivalente al comando git checkout HEAD — <path> and git reset HEAD — <path>
+* **Ctrl-Shift-B**: Equivalente a git status
 
 ### Pane
 * **Ctrl-K, y luego flecha derecha**: Dividr el panel verticalmente
