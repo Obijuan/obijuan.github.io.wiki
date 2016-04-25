@@ -7,6 +7,7 @@
 * **_Ctrl_T_** : Abrir diálogo para búsqueda de ficheros en el proyecto actual
 * **_Ctrl_G_** : Ir a una posición indicada: 30:3
 * **_Ctrl-F_** : Búsqueda y reemplazado. F3 para pasar al siguiente
+** **_Ctrl-Shift-F_** : Búsqueda en todo el proyecto
 
 ### Movimiento texto
 * **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
