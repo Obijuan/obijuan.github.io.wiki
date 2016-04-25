@@ -9,6 +9,10 @@
 * **_Ctrl-F_** : Búsqueda y reemplazado. F3 para pasar al siguiente
 ** **_Ctrl-Shift-F_** : Búsqueda en todo el proyecto
 
+### Pane
+* **Ctrl-K, y luego flecha derecha**: Dividr el panel verticalmente
+* **Ctrl-K, y luego flecha abajo**: Divir el panel horizontalmente
+
 ### Snippets
 * **_ALT-shift-s_**: Ver todos los snippets del fichero actual
 
