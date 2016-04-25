@@ -10,7 +10,7 @@
 ** **_Ctrl-Shift-F_** : Búsqueda en todo el proyecto
 
 ### Snippets
-* **_Ctrl-shift-A_**: Ver todos los snippets del fichero actual
+* **_ALT-shift-s_**: Ver todos los snippets del fichero actual
 
 ### Movimiento texto
 * **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
