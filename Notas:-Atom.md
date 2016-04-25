@@ -7,6 +7,10 @@
 * **_Ctrl_T_** : Abrir diálogo para búsqueda de ficheros en el proyecto actual
 * **_Ctrl_G_** : Ir a una posición indicada: 30:3
 
+### Desplazamientos
+* **_Ctrl-Flecha derecha_** : Moverse una palabra a la derecha
+* **_Ctrl_Flecha izquierda_** : Moverse una palabra a la izquierda
+
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
 * **_Ctrl-F2_**: Ver todos los bookmarks
