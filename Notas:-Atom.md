@@ -28,6 +28,9 @@
 * **_Ctrl+Shift+K_**: Borrar la línea actual
 * **_Alt-D_**: Borrar hasta el final de la palabra
 
+### Multiples cursores
+* **_Ctrl+click_**: Crear un cursor nuevo
+
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
 * **_Ctrl-F2_**: Ver todos los bookmarks
