@@ -24,6 +24,9 @@
 * **_Ctrl-L_**: Seleccionar la línea entera
 * **_Ctrl-A_**: Seleccionar el buffer entero
 
+### Borrar texto
+* **_Ctrl+Shift+K_**: Borrar la línea actual
+
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
 * **_Ctrl-F2_**: Ver todos los bookmarks
