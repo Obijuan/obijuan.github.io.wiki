@@ -26,6 +26,7 @@
 
 ### Borrar texto
 * **_Ctrl+Shift+K_**: Borrar la línea actual
+* **_Alt-D_**: Borrar hasta el final de la palabra
 
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
