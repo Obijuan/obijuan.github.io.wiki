@@ -23,6 +23,7 @@
 * **_Shift-Flecha abajo_**: Ampliar la selección a la línea inferior
 * **_Ctrl-L_**: Seleccionar la línea entera
 * **_Ctrl-A_**: Seleccionar el buffer entero
+* **_Ctrl-D_**: Seleccionar una palabra
 
 ### Borrar texto
 * **_Ctrl+Shift+K_**: Borrar la línea actual
