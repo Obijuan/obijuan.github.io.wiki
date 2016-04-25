@@ -1,5 +1,6 @@
 ## Teclas
-* Cntrl-shift-p : abrir paleta de comandos
+* _Ctrl-shift-p_ : abrir paleta de comandos
+* _Ctrl-, : Abrir los settings
 
 ## Referencias
 * [Manual de Atom](http://flight-manual.atom.io/)
