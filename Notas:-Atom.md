@@ -65,5 +65,9 @@ Otra opción interesante es abrir el fichero en el explorador de ficheros!!!!
 
 [Atom web](http://flight-manual.atom.io/using-atom/sections/snippets/)
 
+## Scope names
+
+[Scope names](https://atom.io/packages/file-types)
+
 ## Referencias
 * [Manual de Atom](http://flight-manual.atom.io/)
