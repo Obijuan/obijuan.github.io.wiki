@@ -15,6 +15,7 @@
 ### Desplazamientos
 * **_Ctrl-Flecha derecha_** : Moverse una palabra a la derecha
 * **_Ctrl_Flecha izquierda_** : Moverse una palabra a la izquierda
+* **_Ctrl-M_**: Mover cursor de un paréntesis al más cercano
 
 ### Selección
 * **_Shift-Flecha derecha_**: Ampliar la seleccion al siguiente caracter
