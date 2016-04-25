@@ -25,6 +25,7 @@
 * **_Ctrl-L_**: Seleccionar la línea entera
 * **_Ctrl-A_**: Seleccionar el buffer entero
 * **_Ctrl-D_**: Seleccionar una palabra
+* **_Ctrl-Alt-M_**: seleccionar todo lo que está dentro de los paréntesis (o brackets, llaves...)
 
 ### Borrar texto
 * **_Ctrl+Shift+K_**: Borrar la línea actual
