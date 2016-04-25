@@ -6,6 +6,7 @@
 * **_Ctrl-\_** : Expandir/ocultar el arbol de ficheros (de la izquierda) (View/Toogle-tree-view)
 * **_Ctrl_T_** : Abrir diálogo para búsqueda de ficheros en el proyecto actual
 * **_Ctrl_G_** : Ir a una posición indicada: 30:3
+* **_Ctrl-F_** : Búsqueda y reemplazado
 
 ### Movimiento texto
 * **_Ctrl-Flecha arriba_**: Mover la línea actual hacia arriba
