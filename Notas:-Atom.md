@@ -20,6 +20,8 @@
 * **_Shift-Flecha izquierda_**: Ampliar la selección al caracter anterior
 * **_Shift-Flecha arriba_**: Ampliar la seleccion a la linea superior
 * **_Shift-Flecha abajo_**: Ampliar la selección a la línea inferior
+* **_Ctrl-L_**: Seleccionar la línea entera
+* **_Ctrl-A_**: Seleccionar el buffer entero
 
 ### Bookmark
 * **_Ctrl-shift-F2_**: Cambiar el bookmark de una línea
