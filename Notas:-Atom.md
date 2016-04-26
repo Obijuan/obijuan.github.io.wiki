@@ -15,6 +15,9 @@
 * **Alt-G, O**: Abrir el fichero en github
 * **Ctrl-Shift-M**: Previsualizar el markdown
 
+## Packages
+* **Ctrl-Alt-R**: Recargar la ventana (para que se re-ejecute el paquete)
+
 ### Pane
 * **Ctrl-K, y luego flecha derecha**: Dividr el panel verticalmente
 * **Ctrl-K, y luego flecha abajo**: Divir el panel horizontalmente
