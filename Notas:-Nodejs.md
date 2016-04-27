@@ -85,7 +85,7 @@ undefined
 ```
 
 
-### Lecciones aprendidas
+## Lecciones aprendidas
 
 * Sacar mensajes en la consola
 ```javascript
