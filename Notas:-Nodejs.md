@@ -65,6 +65,26 @@ function answer(d) {
 stdin.addListener("data", answer);
 ```
 
+## Modo interactivo: Ejemplo 3
+
+Ejecutando nodejs directamente se abre el modo interactivo:
+
+```
+$ node
+> 
+```
+
+Cargamos nuestro programa con .load main.js. Y podemos probar las funciones definidas:
+
+```
+> .load main.js
+> suma(2, 3)
+resultado: 5
+undefined
+>
+```
+
+
 ### Lecciones aprendidas
 
 * Sacar mensajes en la consola
