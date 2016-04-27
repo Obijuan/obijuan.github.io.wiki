@@ -1,6 +1,6 @@
 ## Instalación
 
-Estoy en Ubuntu 15.10. He instalado nodejs 5.x con estos comandos ([Instrucciones aquí](https://nodejs.org/en/download/package-manager/)):
+Estoy en **Ubuntu 15.10**. He instalado **nodejs 5.x** con estos comandos ([Instrucciones aquí](https://nodejs.org/en/download/package-manager/)):
 
 ```
 $ curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
