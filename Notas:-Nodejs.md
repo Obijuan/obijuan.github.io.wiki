@@ -45,5 +45,49 @@ Bienvenido Mr. Node
 ...
 ```
 
+### Lecciones aprendidas
+
+* Sacar mensajes en la consola
+```javascript
+console.log("Probando ejemplo hola mundo 1");
+```
+
+Al ejecutar en terminal, salen por el terminal. Si se ejecutan desde Atom, salen en la consola del "navegador" (que se muestra con View/developer/toggle developer tools)
+
+* Declaración de una función
+
+```javascript
+function test1() {
+  console.log("Function test1")
+}
+```
+
+* Imprimir en stdout
+
+```javascript
+function test3() {
+  process.stdout.write('.')
+}
+```
+Saca el carácter directamente por la salida estándar, pero NO POR LA CONSOLA DE ATOM. Cuando se ejecuta desde un terminal de comandos se ven los mensajes
+
+* Temporizaciones:
+
+Ejecuta la función test1() cada segundo. Y la test3() cada 100 ms
+
+```javascript
+setInterval(test1, 1000);
+setInterval(test3, 100);
+```
+
+* Las funciones son objetos
+
+Podemos imprimir un mensaje cada 1 seg incrustando la función como un objeto:
+
+```javascript
+setInterval( function() { console.log("hola");}, 100);
+```
+
+
 ## Referencias
 * [de_cocinicas_con_nodejs](https://github.com/Obijuan/de_cocinicas_con_nodejs)
