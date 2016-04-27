@@ -79,6 +79,7 @@ Otra opción interesante es abrir el fichero en el explorador de ficheros!!!!
 * (O también se puede ejecutar desde el menú package/package-generator/Generate package)
 * Introducir la ruta y el nombre del paquete
 * Editar el package.json
+* Crear el programa principal en la carpeta lib
 
 
 ## Referencias
