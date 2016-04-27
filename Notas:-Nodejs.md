@@ -10,6 +10,7 @@ Comprobamos que está instalado:
 
 ```
 $ nodejs --version
+v5.11.0
 ```
 
 
