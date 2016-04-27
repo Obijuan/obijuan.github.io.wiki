@@ -56,6 +56,7 @@ function ask() {
 
 ask();
 
+//-- Callback function. Se ejecuta cada vez que se ha introducido un texto nuevo
 function answer(d) {
   console.log("Has escrito: ---" + d.toString().trim() + '---');
   ask()
