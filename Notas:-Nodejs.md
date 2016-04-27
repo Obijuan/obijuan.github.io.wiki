@@ -128,5 +128,26 @@ Podemos imprimir un mensaje cada 1 seg incrustando la función como un objeto:
 setInterval( function() { console.log("hola");}, 100);
 ```
 
+* Listas:
+
+```javascript
+var l = ["hola", "k", "ase", 2];
+l[0]
+```
+
+* Diccionarios:
+
+```javascript
+var obj = {primero:"hola", segundo:"caca", tercer: "adios"};
+obj["primero"];
+```
+
+* Carga de módulos:
+
+```
+var repl = require("repl");
+```
+
+
 ## Referencias
 * [de_cocinicas_con_nodejs](https://github.com/Obijuan/de_cocinicas_con_nodejs)
