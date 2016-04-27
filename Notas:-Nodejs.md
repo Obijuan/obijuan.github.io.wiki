@@ -45,6 +45,9 @@ Bienvenido Mr. Node
 ...
 ```
 
+## Entrada por consola: ejemplo 02-random
+
+
 ### Lecciones aprendidas
 
 * Sacar mensajes en la consola
@@ -87,7 +90,6 @@ Podemos imprimir un mensaje cada 1 seg incrustando la función como un objeto:
 ```javascript
 setInterval( function() { console.log("hola");}, 100);
 ```
-
 
 ## Referencias
 * [de_cocinicas_con_nodejs](https://github.com/Obijuan/de_cocinicas_con_nodejs)
