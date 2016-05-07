@@ -81,6 +81,10 @@ Otra opción interesante es abrir el fichero en el explorador de ficheros!!!!
 * Editar el package.json
 * Crear el programa principal en la carpeta lib
 
+Para sacar una release:
+* apm publish minor
+
+
 
 ## Referencias
 * [Manual de Atom](http://flight-manual.atom.io/)
