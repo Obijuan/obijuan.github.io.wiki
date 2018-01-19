@@ -26,19 +26,19 @@ Fri Jan 22 04:49:08 UTC 2016 x86_64 x86_64 x86_64 GNU/Linux
 Para realizar la instalación hay que seguir los siguientes paso:
 
 * **Instalar qemu**:
-    ```
+```
 $ sudo apt-get install qemu
-    ```
+```
 
 * **Crear un disco virtual de 40GB**:
 
     En nuestro home creamos el directorio **machines/windows** y entramos en él:
-    ```
+```
 mkdir machines
 cd machines/
 mkdir windows
 cd windows/
-    ```
+```
 
     Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
 
