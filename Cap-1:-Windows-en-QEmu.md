@@ -42,35 +42,35 @@ cd windows/
 
     Ahora creamos un disco de **40G**, de tipo **qcow2** que tiene un tamaño dinámico y crece según vayamos añadiendo cosas
 
-    ```
+```
 $ qemu-img create -f qcow2 disk.qcow2 40G
 Formatting 'disk.qcow2', fmt=qcow2 size=42949672960 encryption=off 
 cluster_size=65536 lazy_refcounts=off refcount_bits=16
-    ```
+```
 
     A partir de ahora **~/machines/windows** será nuestro **directorio de trabajo**
 
 * **Cargar el modulo KVM** para que vaya más rápido:
-    ```bash
+```bash
 $ sudo modprobe kvm_intel
-    ```
+```
     Podemos comprobar si ya está cargado con:
 
-    ```bash
+```bash
 $ lsmod | grep kvm
 kvm_intel             167936  0
 kvm                   512000  1 kvm_intel
-    ```
+```
 
     Para hacer que se **cargue al arrancar** el ordenador, editamos el fichero **/etc/modprobe.d/kvm.conf**:
-    ```bash
+```bash
 $ sudo gedit /etc/modprobe.d/kvm.conf
-    ```
+```
 
     y añadimos el módulo:
-    ```
+```
 kvm_intel
-    ```
+```
 
 **¡Nuestra máquina virtual está lista!**
 
@@ -81,9 +81,9 @@ kvm_intel
     Cambiarle el nombre a **install.iso**
 
 * **Lanzar la máquina virtual**:
-   ```
+```
 $ qemu-system-x86_64 -enable-kvm -m 4096 -cdrom install.iso -boot d disk.qcow2
-   ```
+```
    El parámetro **-m 4096** indica que usaremos **4GB** de memoria RAM
 
    Comenzará a ejecutarse la instalación de Windows 7:
